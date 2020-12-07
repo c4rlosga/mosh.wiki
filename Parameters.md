@@ -1,5 +1,5 @@
 ## Use of `parameters` in a function
-When defining a function (typically external, in `commands.py`) you'll see that one of the two required arguments is `parameters` along with [pipedInput](wiki/pipedInput).
+When defining a function (typically external, in `commands.py`) you'll see that one of the two required arguments is `parameters` along with [pipedInput](pipedInput).
 What it contains is a list (Python term for array) with the arguments that the user passed for that command.
 
 For instance, if the user runs:
